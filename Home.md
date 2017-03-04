@@ -1,0 +1,1 @@
+Note the ECG firmware is on branch ads1292r_with_sram
